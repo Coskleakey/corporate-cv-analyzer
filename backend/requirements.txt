@@ -1,0 +1,10 @@
+flask==3.0.3
+flask-cors==4.0.1
+PyMuPDF==1.24.5
+python-dotenv==1.0.1
+werkzeug==3.0.3
+gunicorn==22.0.0
+
+# LLM — Google Gemini (generous free tier: 15 RPM / 1M tokens per day)
+# Get a free API key at: https://aistudio.google.com
+google-genai>=0.8.0
